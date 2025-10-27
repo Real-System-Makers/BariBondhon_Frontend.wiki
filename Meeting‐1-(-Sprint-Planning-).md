@@ -1,5 +1,6 @@
 ##  Date : 20/10/2025
 ## Location : BUBT Lab 518
+## Duration: 30 minutes
 ###  Participant(s) : SA(593),NS(630),RH(067)
 
 Key Activities of that meeting:
