@@ -7,8 +7,10 @@ Key Activities of that meeting:
  
 **What happened:**
  Converted raw codes into framework(next JS)
+
 **What challenges are faced:**
  Some of the component is mis matched 
+
 **What will be done next:**
  Starting Backend,
  fixing the missing component in the pages(frontend).
